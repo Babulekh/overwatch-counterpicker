@@ -74,191 +74,7 @@ type Hero = {
   };
 };
 
-export const heroes: Hero[] = [
-  {
-    name: 'Shion',
-    counterpicks: {
-      tank: {
-        Zarya: 5,
-        Domina: 7,
-      },
-      dps: {
-        Pharah: 7,
-        Echo: 7,
-        Mei: 5,
-      },
-      support: {
-        Brigitte: 7,
-        Moira: 7,
-      },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Ana',
-    counterpicks: {
-      tank: {
-        'D.Va': 5,
-        'Wrecking Ball': 5,
-        'Junker Queen': 3,
-      },
-      dps: {
-        Widowmaker: 5,
-        Tracer: 7,
-      },
-      support: {
-        Kiriko: 5,
-      },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Anran',
-    counterpicks: {
-      tank: {
-        Zarya: 5,
-        Domina: 7,
-        Orisa: 7,
-      },
-      dps: {
-        Pharah: 7,
-        Echo: 7,
-        Mei: 5,
-      },
-      support: {
-        Brigitte: 5,
-        Moira: 7,
-        Kiriko: 7,
-      },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Ashe',
-    counterpicks: {
-      tank: {
-        Reinhardt: 7,
-      },
-      dps: {
-        Widowmaker: 7,
-        Hanzo: 5,
-        Tracer: 7,
-      },
-      support: {},
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Baptiste',
-    counterpicks: {
-      tank: {
-        'D.Va': 7,
-        Roadhog: 7,
-      },
-      dps: {
-        Hanzo: 7,
-        Genji: 7,
-      },
-      support: {},
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Bastion',
-    counterpicks: {
-      tank: {
-        Roadhog: 7,
-        Sigma: 7,
-      },
-      dps: {
-        Junkrat: 7,
-        Reaper: 7,
-      },
-      support: {
-        Ana: 7,
-      },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Brigitte',
-    counterpicks: {
-      tank: {},
-      dps: {
-        Junkrat: 7,
-        Hanzo: 7,
-        Pharah: 7,
-        Bastion: 7,
-      },
-      support: {},
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Cassidy',
-    counterpicks: {
-      tank: {
-        Winston: 7,
-        Sigma: 7,
-      },
-      dps: {
-        Widowmaker: 7,
-        Tracer: 7,
-      },
-      support: {
-        Baptiste: 7,
-      },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
+export const tankHeroes: Hero[] = [
   {
     name: 'D.Va',
     counterpicks: {
@@ -316,6 +132,303 @@ export const heroes: Hero[] = [
       },
       support: {
         Brigitte: 7,
+      },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Hazard',
+    counterpicks: {
+      tank: {
+        Reinhardt: 7,
+        Orisa: 7,
+      },
+      dps: { Pharah: 7, Sombra: 7, Echo: 7, Ashe: 7 },
+      support: {
+        Brigitte: 7,
+        Lifeweaver: 7,
+      },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Junker Queen',
+    counterpicks: {
+      tank: {
+        Orisa: 7,
+      },
+      dps: {
+        Bastion: 7,
+        Hanzo: 7,
+        Mei: 7,
+      },
+      support: {
+        Zenyatta: 7,
+      },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Mauga',
+    counterpicks: {
+      tank: { Sigma: 7, Roadhog: 7 },
+      dps: {},
+      support: {
+        Kiriko: 7,
+      },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Orisa',
+    counterpicks: {
+      tank: {
+        Zarya: 7,
+        Winston: 7,
+      },
+      dps: {
+        Junkrat: 7,
+        Reaper: 7,
+      },
+      support: {
+        Zenyatta: 7,
+      },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Ramattra',
+    counterpicks: {
+      tank: {},
+      dps: {},
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Reinhardt',
+    counterpicks: {
+      tank: { Roadhog: 7, 'Wrecking Ball': 7 },
+      dps: {
+        Bastion: 7,
+        Symmetra: 7,
+        Junkrat: 7,
+      },
+      support: {
+        Ana: 7,
+      },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Roadhog',
+    counterpicks: {
+      tank: { Zarya: 7 },
+      dps: { Widowmaker: 7, Reaper: 7 },
+      support: { Ana: 7 },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Sigma',
+    counterpicks: {
+      tank: {
+        Orisa: 7,
+        Reinhardt: 7,
+      },
+      dps: {
+        Symmetra: 7,
+        Anran: 7,
+      },
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Winston',
+    counterpicks: {
+      tank: { Roadhog: 7, Mauga: 7 },
+      dps: { Reaper: 7, Junkrat: 7 },
+      support: { Ana: 7, Moira: 7, Mizuki: 5 },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Wrecking Ball',
+    counterpicks: {
+      tank: { Roadhog: 7, Mauga: 7 },
+      dps: { Sombra: 7, Reaper: 7, Bastion: 7, Tracer: 7 },
+      support: { Mizuki: 7 },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Zarya',
+    counterpicks: {
+      tank: {},
+      dps: { Pharah: 7, Sombra: 7, Bastion: 7 },
+      support: { Zenyatta: 7 },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+];
+export const dpsHeroes: Hero[] = [
+  {
+    name: 'Anran',
+    counterpicks: {
+      tank: {
+        Zarya: 5,
+        Domina: 7,
+        Orisa: 7,
+      },
+      dps: {
+        Pharah: 7,
+        Echo: 7,
+        Mei: 5,
+      },
+      support: {
+        Brigitte: 5,
+        Moira: 7,
+        Kiriko: 7,
+      },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Ashe',
+    counterpicks: {
+      tank: {
+        Reinhardt: 7,
+      },
+      dps: {
+        Widowmaker: 7,
+        Hanzo: 5,
+        Tracer: 7,
+      },
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Bastion',
+    counterpicks: {
+      tank: {
+        Roadhog: 7,
+        Sigma: 7,
+      },
+      dps: {
+        Junkrat: 7,
+        Reaper: 7,
+      },
+      support: {
+        Ana: 7,
+      },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Cassidy',
+    counterpicks: {
+      tank: {
+        Winston: 7,
+        Sigma: 7,
+      },
+      dps: {
+        Widowmaker: 7,
+        Tracer: 7,
+      },
+      support: {
+        Baptiste: 7,
       },
     },
     synergies: [],
@@ -430,84 +543,6 @@ export const heroes: Hero[] = [
     },
   },
   {
-    name: 'Hazard',
-    counterpicks: {
-      tank: {
-        Reinhardt: 7,
-        Orisa: 7,
-      },
-      dps: { Pharah: 7, Sombra: 7, Echo: 7, Ashe: 7 },
-      support: {
-        Brigitte: 7,
-        Lifeweaver: 7,
-      },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Illari',
-    counterpicks: {
-      tank: {
-        'Wrecking Ball': 7,
-      },
-      dps: {
-        Reaper: 7,
-      },
-      support: {},
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Jetpack Cat',
-    counterpicks: {
-      tank: {},
-      dps: {},
-      support: {},
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Junker Queen',
-    counterpicks: {
-      tank: {
-        Orisa: 7,
-      },
-      dps: {
-        Bastion: 7,
-        Hanzo: 7,
-        Mei: 7,
-      },
-      support: {
-        Zenyatta: 7,
-      },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
     name: 'Junkrat',
     counterpicks: {
       tank: {},
@@ -518,95 +553,6 @@ export const heroes: Hero[] = [
       },
       support: {
         Kiriko: 7,
-      },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Juno',
-    counterpicks: {
-      tank: {},
-      dps: {},
-      support: {},
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Kiriko',
-    counterpicks: {
-      tank: {
-        Reinhardt: 3
-      },
-      dps: {
-        Widowmaker: 7,
-        Sombra: 7,
-        Sojourn: 7,
-        Tracer: 7,
-      },
-      support: {},
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Lifeweaver',
-    counterpicks: {
-      tank: {
-        Reinhardt: 3
-      },
-      dps: {
-        Sojourn: 7,
-        Sierra: 7
-      },
-      support: {},
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Lucio',
-    counterpicks: {
-      tank: {},
-      dps: { Pharah: 7, Torbjorn: 7, Bastion: 7 },
-      support: { Moira: 7 },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Mauga',
-    counterpicks: {
-      tank: { Sigma: 7, Roadhog: 7 },
-      dps: {},
-      support: {
-        Kiriko: 7
       },
     },
     synergies: [],
@@ -638,97 +584,11 @@ export const heroes: Hero[] = [
     },
   },
   {
-    name: 'Mercy',
-    counterpicks: {
-      tank: { Winston: 7, 'Wrecking Ball': 5, Roadhog: 7 },
-      dps: { Widowmaker: 7, Sojourn: 7, 'Soldier 76': 7 },
-      support: {},
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Mizuki',
-    counterpicks: {
-      tank: {},
-      dps: {},
-      support: {},
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Moira',
-    counterpicks: {
-      tank: { 'Wrecking Ball': 7, Winston: 7 },
-      dps: {
-        Widowmaker: 7,
-        Sombra: 7,
-      },
-      support: { Brigitte: 7 },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Orisa',
-    counterpicks: {
-      tank: {
-        Zarya: 7,
-        Winston: 7,
-      },
-      dps: {
-        Junkrat: 7,
-        Reaper: 7,
-      },
-      support: {
-        Zenyatta: 7,
-      },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
     name: 'Pharah',
     counterpicks: {
       tank: {},
       dps: { 'Soldier 76': 7, Widowmaker: 7, Hanzo: 7, Sojourn: 7 },
       support: { Ana: 7, 'Jetpack Cat': 5 },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Ramattra',
-    counterpicks: {
-      tank: {},
-      dps: {},
-      support: {},
     },
     synergies: [],
     comps: {
@@ -764,32 +624,21 @@ export const heroes: Hero[] = [
     },
   },
   {
-    name: 'Reinhardt',
+    name: 'Shion',
     counterpicks: {
-      tank: { Roadhog: 7, 'Wrecking Ball': 7 },
+      tank: {
+        Zarya: 5,
+        Domina: 7,
+      },
       dps: {
-        Bastion: 7,
-        Symmetra: 7,
-        Junkrat: 7,
+        Pharah: 7,
+        Echo: 7,
+        Mei: 5,
       },
       support: {
-        Ana: 7,
+        Brigitte: 7,
+        Moira: 7,
       },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Roadhog',
-    counterpicks: {
-      tank: { Zarya: 7 },
-      dps: { Widowmaker: 7, Reaper: 7 },
-      support: { Ana: 7 },
     },
     synergies: [],
     comps: {
@@ -812,27 +661,6 @@ export const heroes: Hero[] = [
       support: {
         Moira: 5,
       },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
-    name: 'Sigma',
-    counterpicks: {
-      tank: {
-        Orisa: 7,
-        Reinhardt: 7,
-      },
-      dps: {
-        Symmetra: 7,
-        Anran: 7,
-      },
-      support: {},
     },
     synergies: [],
     comps: {
@@ -1002,12 +830,23 @@ export const heroes: Hero[] = [
       rush: 1,
     },
   },
+];
+export const supportHeroes: Hero[] = [
   {
-    name: 'Winston',
+    name: 'Ana',
     counterpicks: {
-      tank: { Roadhog: 7, Mauga: 7 },
-      dps: { Reaper: 7, Junkrat: 7 },
-      support: { Ana: 7, Moira: 7, Mizuki: 5 },
+      tank: {
+        'D.Va': 5,
+        'Wrecking Ball': 5,
+        'Junker Queen': 3,
+      },
+      dps: {
+        Widowmaker: 5,
+        Tracer: 7,
+      },
+      support: {
+        Kiriko: 5,
+      },
     },
     synergies: [],
     comps: {
@@ -1018,11 +857,191 @@ export const heroes: Hero[] = [
     },
   },
   {
-    name: 'Wrecking Ball',
+    name: 'Baptiste',
     counterpicks: {
-      tank: { Roadhog: 7, Mauga: 7 },
-      dps: { Sombra: 7, Reaper: 7, Bastion: 7, Tracer: 7 },
-      support: { Mizuki: 7 },
+      tank: {
+        'D.Va': 7,
+        Roadhog: 7,
+      },
+      dps: {
+        Hanzo: 7,
+        Genji: 7,
+      },
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Brigitte',
+    counterpicks: {
+      tank: {},
+      dps: {
+        Junkrat: 7,
+        Hanzo: 7,
+        Pharah: 7,
+        Bastion: 7,
+      },
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Illari',
+    counterpicks: {
+      tank: {
+        'Wrecking Ball': 7,
+      },
+      dps: {
+        Reaper: 7,
+      },
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Jetpack Cat',
+    counterpicks: {
+      tank: {},
+      dps: {},
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Juno',
+    counterpicks: {
+      tank: {},
+      dps: {},
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Kiriko',
+    counterpicks: {
+      tank: {
+        Reinhardt: 3,
+      },
+      dps: {
+        Widowmaker: 7,
+        Sombra: 7,
+        Sojourn: 7,
+        Tracer: 7,
+      },
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Lifeweaver',
+    counterpicks: {
+      tank: {
+        Reinhardt: 3,
+      },
+      dps: {
+        Sojourn: 7,
+        Sierra: 7,
+      },
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Lucio',
+    counterpicks: {
+      tank: {},
+      dps: { Pharah: 7, Torbjorn: 7, Bastion: 7 },
+      support: { Moira: 7 },
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Mercy',
+    counterpicks: {
+      tank: { Winston: 7, 'Wrecking Ball': 5, Roadhog: 7 },
+      dps: { Widowmaker: 7, Sojourn: 7, 'Soldier 76': 7 },
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Mizuki',
+    counterpicks: {
+      tank: {},
+      dps: {},
+      support: {},
+    },
+    synergies: [],
+    comps: {
+      dive: 1,
+      brawl: 1,
+      poke: 1,
+      rush: 1,
+    },
+  },
+  {
+    name: 'Moira',
+    counterpicks: {
+      tank: { 'Wrecking Ball': 7, Winston: 7 },
+      dps: {
+        Widowmaker: 7,
+        Sombra: 7,
+      },
+      support: { Brigitte: 7 },
     },
     synergies: [],
     comps: {
@@ -1048,21 +1067,6 @@ export const heroes: Hero[] = [
     },
   },
   {
-    name: 'Zarya',
-    counterpicks: {
-      tank: {},
-      dps: { Pharah: 7, Sombra: 7, Bastion: 7 },
-      support: { Zenyatta: 7 },
-    },
-    synergies: [],
-    comps: {
-      dive: 1,
-      brawl: 1,
-      poke: 1,
-      rush: 1,
-    },
-  },
-  {
     name: 'Zenyatta',
     counterpicks: {
       tank: { 'Junker Queen': 7, Winston: 7, 'Wrecking Ball': 7 },
@@ -1078,3 +1082,5 @@ export const heroes: Hero[] = [
     },
   },
 ];
+
+export const heroes: Hero[] = [...tankHeroes, ...dpsHeroes, ...supportHeroes];
