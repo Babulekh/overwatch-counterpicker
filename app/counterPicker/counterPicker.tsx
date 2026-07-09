@@ -5,10 +5,10 @@ import TeamSynergy from './Team synergy.jpg';
 import { heroes } from './heroes';
 
 export function CounterPicker() {
-  const [heroSearch, serHeroSearch] = useState('aaa');
+  const [heroSearch, setHeroSearch] = useState('aaa');
 
   const filteredHeroes = useMemo(() => {
-    return heroes.filter(({ name }) => name.includes(heroSearch));
+    return heroes.filter(({ name }) => name.match(new RegExp(heroSearch, 'i')));
   }, [heroSearch]);
 
   return (
@@ -19,12 +19,27 @@ export function CounterPicker() {
       <input
         type="text"
         value={heroSearch}
-        onChange={(e) => serHeroSearch(e.target.value)}
+        onChange={(e) => setHeroSearch(e.target.value)}
       />
 
-      <div>
+      <div className="grid grid-cols-4 gap-4">
         {filteredHeroes.map((hero) => (
-          <div key={hero.name}>{hero.name}</div>
+          <div
+            className="flex flex-col"
+            key={hero.name}>
+            <img
+              className="w-40 rounded-2xl"
+              style={{ background: '#c8ddf8' }}
+              src={`./Hero Images/${hero.name}.png`}
+            />
+            <div className="text-2xl">{hero.name}</div>
+            <div className="countersSubtitle">Counters</div>
+            <div className="flex flex-col pl-1 pt-1">
+              {Object.keys(hero.counterpicks.tank).length > 0 && <div>Tank: {Object.keys(hero.counterpicks.tank).join(', ')}</div>}
+              {Object.keys(hero.counterpicks.dps).length > 0 && <div>DPS: {Object.keys(hero.counterpicks.dps).join(', ')}</div>}
+              {Object.keys(hero.counterpicks.support).length > 0 && <div>Support: {Object.keys(hero.counterpicks.support).join(', ')}</div>}
+            </div>
+          </div>
         ))}
       </div>
     </main>
