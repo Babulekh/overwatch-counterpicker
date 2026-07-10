@@ -149,7 +149,12 @@ export const tankHeroes: Hero[] = [
         Reinhardt: 7,
         Orisa: 7,
       },
-      damage: { Pharah: 7, Sombra: 7, Echo: 7, Ashe: 7 },
+      damage: {
+        Pharah: 7,
+        Sombra: 7,
+        Echo: 7,
+        Ashe: 7,
+      },
       support: {
         Brigitte: 7,
         Lifeweaver: 7,
@@ -189,7 +194,10 @@ export const tankHeroes: Hero[] = [
   {
     name: 'Mauga',
     counterpicks: {
-      tank: { Sigma: 7, Roadhog: 7 },
+      tank: {
+        Sigma: 7,
+        Roadhog: 7,
+      },
       damage: {},
       support: {
         Kiriko: 7,
@@ -244,7 +252,10 @@ export const tankHeroes: Hero[] = [
   {
     name: 'Reinhardt',
     counterpicks: {
-      tank: { Roadhog: 7, 'Wrecking Ball': 7 },
+      tank: {
+        Roadhog: 7,
+        'Wrecking Ball': 7,
+      },
       damage: {
         Bastion: 7,
         Symmetra: 7,
@@ -265,9 +276,16 @@ export const tankHeroes: Hero[] = [
   {
     name: 'Roadhog',
     counterpicks: {
-      tank: { Zarya: 7 },
-      damage: { Widowmaker: 7, Reaper: 7 },
-      support: { Ana: 7 },
+      tank: {
+        Zarya: 7,
+      },
+      damage: {
+        Widowmaker: 7,
+        Reaper: 7,
+      },
+      support: {
+        Ana: 7,
+      },
     },
     synergies: [],
     comps: {
@@ -301,9 +319,19 @@ export const tankHeroes: Hero[] = [
   {
     name: 'Winston',
     counterpicks: {
-      tank: { Roadhog: 7, Mauga: 7 },
-      damage: { Reaper: 7, Junkrat: 7 },
-      support: { Ana: 7, Moira: 7, Mizuki: 5 },
+      tank: {
+        Roadhog: 7,
+        Mauga: 7,
+      },
+      damage: {
+        Reaper: 7,
+        Junkrat: 7,
+      },
+      support: {
+        Ana: 7,
+        Moira: 7,
+        Mizuki: 5,
+      },
     },
     synergies: [],
     comps: {
@@ -316,9 +344,19 @@ export const tankHeroes: Hero[] = [
   {
     name: 'Wrecking Ball',
     counterpicks: {
-      tank: { Roadhog: 7, Mauga: 7 },
-      damage: { Sombra: 7, Reaper: 7, Bastion: 7, Tracer: 7 },
-      support: { Mizuki: 7 },
+      tank: {
+        Roadhog: 7,
+        Mauga: 7,
+      },
+      damage: {
+        Sombra: 7,
+        Reaper: 7,
+        Bastion: 7,
+        Tracer: 7,
+      },
+      support: {
+        Mizuki: 7,
+      },
     },
     synergies: [],
     comps: {
@@ -332,8 +370,14 @@ export const tankHeroes: Hero[] = [
     name: 'Zarya',
     counterpicks: {
       tank: {},
-      damage: { Pharah: 7, Sombra: 7, Bastion: 7 },
-      support: { Zenyatta: 7 },
+      damage: {
+        Pharah: 7,
+        Sombra: 7,
+        Bastion: 7,
+      },
+      support: {
+        Zenyatta: 7,
+      },
     },
     synergies: [],
     comps: {
@@ -462,9 +506,15 @@ export const damageHeroes: Hero[] = [
   {
     name: 'Emre',
     counterpicks: {
-      tank: { Winston: 7 },
-      damage: { Widowmaker: 7 },
-      support: { Moira: 5 },
+      tank: {
+        Winston: 7,
+      },
+      damage: {
+        Widowmaker: 7,
+      },
+      support: {
+        Moira: 5,
+      },
     },
     synergies: [],
     comps: {
@@ -587,8 +637,16 @@ export const damageHeroes: Hero[] = [
     name: 'Pharah',
     counterpicks: {
       tank: {},
-      damage: { 'Soldier 76': 7, Widowmaker: 7, Hanzo: 7, Sojourn: 7 },
-      support: { Ana: 7, 'Jetpack Cat': 5 },
+      damage: {
+        'Soldier 76': 7,
+        Widowmaker: 7,
+        Hanzo: 7,
+        Sojourn: 7,
+      },
+      support: {
+        Ana: 7,
+        'Jetpack Cat': 5,
+      },
     },
     synergies: [],
     comps: {
@@ -673,9 +731,16 @@ export const damageHeroes: Hero[] = [
   {
     name: 'Sojourn',
     counterpicks: {
-      tank: { Winston: 7, Zarya: 7 },
-      damage: { Widowmaker: 7 },
-      support: { Lucio: 7 },
+      tank: {
+        Winston: 7,
+        Zarya: 7,
+      },
+      damage: {
+        Widowmaker: 7,
+      },
+      support: {
+        Lucio: 7,
+      },
     },
     synergies: [],
     comps: {
@@ -688,7 +753,11 @@ export const damageHeroes: Hero[] = [
   {
     name: 'Soldier 76',
     counterpicks: {
-      tank: { Roadhog: 7, Sigma: 7, Winston: 7 },
+      tank: {
+        Roadhog: 7,
+        Sigma: 7,
+        Winston: 7,
+      },
       damage: {
         Genji: 7,
         Reaper: 5,
@@ -710,7 +779,12 @@ export const damageHeroes: Hero[] = [
     name: 'Sombra',
     counterpicks: {
       tank: {},
-      damage: { Tracer: 7, Hanzo: 7, Junkrat: 7, Widowmaker: 7 },
+      damage: {
+        Tracer: 7,
+        Hanzo: 7,
+        Junkrat: 7,
+        Widowmaker: 7,
+      },
       support: {},
     },
     synergies: [],
@@ -770,7 +844,12 @@ export const damageHeroes: Hero[] = [
       tank: {
         Winston: 7,
       },
-      damage: { Torbjorn: 7, Widowmaker: 7, Pharah: 7, Echo: 7 },
+      damage: {
+        Torbjorn: 7,
+        Widowmaker: 7,
+        Pharah: 7,
+        Echo: 7,
+      },
       support: {
         Moira: 7,
         Tracer: 7,
@@ -818,8 +897,14 @@ export const damageHeroes: Hero[] = [
   {
     name: 'Widowmaker',
     counterpicks: {
-      tank: { Winston: 7, 'Wrecking Ball': 7, Reinhardt: 7 },
-      damage: { Sojourn: 7 },
+      tank: {
+        Winston: 7,
+        'Wrecking Ball': 7,
+        Reinhardt: 7,
+      },
+      damage: {
+        Sojourn: 7,
+      },
       support: {},
     },
     synergies: [],
@@ -992,8 +1077,14 @@ export const supportHeroes: Hero[] = [
     name: 'Lucio',
     counterpicks: {
       tank: {},
-      damage: { Pharah: 7, Torbjorn: 7, Bastion: 7 },
-      support: { Moira: 7 },
+      damage: {
+        Pharah: 7,
+        Torbjorn: 7,
+        Bastion: 7,
+      },
+      support: {
+        Moira: 7,
+      },
     },
     synergies: [],
     comps: {
@@ -1006,8 +1097,16 @@ export const supportHeroes: Hero[] = [
   {
     name: 'Mercy',
     counterpicks: {
-      tank: { Winston: 7, 'Wrecking Ball': 5, Roadhog: 7 },
-      damage: { Widowmaker: 7, Sojourn: 7, 'Soldier 76': 7 },
+      tank: {
+        Winston: 7,
+        'Wrecking Ball': 5,
+        Roadhog: 7,
+      },
+      damage: {
+        Widowmaker: 7,
+        Sojourn: 7,
+        'Soldier 76': 7,
+      },
       support: {},
     },
     synergies: [],
@@ -1036,12 +1135,17 @@ export const supportHeroes: Hero[] = [
   {
     name: 'Moira',
     counterpicks: {
-      tank: { 'Wrecking Ball': 7, Winston: 7 },
+      tank: {
+        'Wrecking Ball': 7,
+        Winston: 7,
+      },
       damage: {
         Widowmaker: 7,
         Sombra: 7,
       },
-      support: { Brigitte: 7 },
+      support: {
+        Brigitte: 7,
+      },
     },
     synergies: [],
     comps: {
@@ -1069,8 +1173,15 @@ export const supportHeroes: Hero[] = [
   {
     name: 'Zenyatta',
     counterpicks: {
-      tank: { 'Junker Queen': 7, Winston: 7, 'Wrecking Ball': 7 },
-      damage: { Genji: 7, Widowmaker: 7 },
+      tank: {
+        'Junker Queen': 7,
+        Winston: 7,
+        'Wrecking Ball': 7,
+      },
+      damage: {
+        Genji: 7,
+        Widowmaker: 7,
+      },
       support: {},
     },
     synergies: [],

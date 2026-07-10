@@ -33,7 +33,7 @@ function CounterPickChart() {
   }, [heroSearch]);
 
   return (
-    <div className="w-4/5">
+    <div className="w-11/12">
       <input
         className="mb-4 text-black"
         style={{ background: '#c8ddf8' }}
@@ -66,7 +66,7 @@ function CounterPickChart() {
 
 function CounterPickFinder() {
   return (
-    <div className='w-4/5'>
+    <div className='w-11/12'>
       <div className=" w-full">
         <div className="flex flex-col gap-4">
           <div className="flex gap-1">
