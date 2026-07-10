@@ -7,17 +7,17 @@ type Props = {
 
 export function HeroCard({ name, counterpicks }: Props) {
   return (
-    <div className="flex flex-col gap-2">
+    <div className="flex items-start gap-2">
       <img
-        className="w-40 rounded-2xl"
+        className="w-40 h-40 rounded-2xl"
         style={{ background: '#c8ddf8' }}
         src={`./Hero Images/${name}.png`}
       />
       <div
-        className="rounded-2xl flex flex-col gap-1 text-black p-1"
+        className="rounded-2xl w-full flex flex-col gap-1 text-black p-2"
         style={{ background: '#c8ddf8' }}>
         <div className="text-2xl">{name}</div>
-        <div className="countersSubtitle">Counters</div>
+        <div>Counters</div>
         <div className="flex flex-col">
           {Object.entries(counterpicks).map(
             ([role, heroes]) =>
