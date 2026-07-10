@@ -1,19 +1,23 @@
 import { useMemo, useState } from 'react';
 
-import { heroes } from './heroes';
+import { HeroCard } from './components/heroCard';
 
-import TankUrl from './tank.svg';
-import DamageUrl from './damage.svg';
-import SupportUrl from './support.svg';
+import { tankHeroes, damageHeroes, supportHeroes } from './heroes';
 
-import Counterpicks from './Counterpicks.jpg';
-import TeamSynergy from './Team synergy.jpg';
+import Counterpicks from './assets/Counterpicks.jpg';
+import TeamSynergy from './assets/Team synergy.jpg';
 
 export function CounterPicker() {
   const [heroSearch, setHeroSearch] = useState('');
 
-  const filteredHeroes = useMemo(() => {
-    return heroes.filter(({ name }) => name.match(new RegExp(heroSearch, 'i')));
+  const filteredHeroesByRole = useMemo(() => {
+    const sanitizedHeroSearch = heroSearch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+    return {
+      Tank: tankHeroes.filter(({ name }) => name.match(new RegExp(sanitizedHeroSearch, 'i'))),
+      Damage: damageHeroes.filter(({ name }) => name.match(new RegExp(sanitizedHeroSearch, 'i'))),
+      Support: supportHeroes.filter(({ name }) => name.match(new RegExp(sanitizedHeroSearch, 'i'))),
+    };
   }, [heroSearch]);
 
   return (
@@ -29,40 +33,24 @@ export function CounterPicker() {
         onChange={(e) => setHeroSearch(e.target.value)}
       />
 
-      <div className="grid grid-cols-4 gap-4">
-        {filteredHeroes.map((hero) => (
-          <div
-            className="flex flex-col gap-2"
-            key={hero.name}>
-            <img
-              className="w-40 rounded-2xl"
-              style={{ background: '#c8ddf8' }}
-              src={`./Hero Images/${hero.name}.png`}
-            />
+      <div className="flex flex-col gap-8 w-full items-center">
+        {Object.entries(filteredHeroesByRole).map(([role, heroes]) => (
+          <details
+            className="flex flex-col gap-4 max-w-3/5 w-full"
+            open>
+            <summary className="text-6xl cursor-pointer select-none">{role}</summary>
             <div
-              className="rounded-2xl flex flex-col gap-1 text-black p-1"
-              style={{ background: '#c8ddf8' }}>
-              <div className="text-2xl">{hero.name}</div>
-              <div className="countersSubtitle">Counters</div>
-              <div className="flex flex-col">
-                {Object.keys(hero.counterpicks.tank).length > 0 && (
-                  <div className="flex gap-1 items-center">
-                    <img src={TankUrl} /> {Object.keys(hero.counterpicks.tank).join(', ')}
-                  </div>
-                )}
-                {Object.keys(hero.counterpicks.dps).length > 0 && (
-                  <div className="flex gap-1 items-center">
-                    <img src={DamageUrl} /> {Object.keys(hero.counterpicks.dps).join(', ')}
-                  </div>
-                )}
-                {Object.keys(hero.counterpicks.support).length > 0 && (
-                  <div className="flex gap-1 items-center">
-                    <img src={SupportUrl} /> {Object.keys(hero.counterpicks.support).join(', ')}
-                  </div>
-                )}
-              </div>
+              key={role}
+              className="grid grid-cols-4 gap-4">
+              {heroes.map((hero) => (
+                <HeroCard
+                  key={hero.name}
+                  name={hero.name}
+                  counterpicks={hero.counterpicks}
+                />
+              ))}
             </div>
-          </div>
+          </details>
         ))}
       </div>
     </main>
