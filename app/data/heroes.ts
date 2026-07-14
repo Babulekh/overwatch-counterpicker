@@ -56,6 +56,15 @@ type HeroStrength = 1 | 3 | 5 | 7;
 
 type HeroCounterPicks = Partial<Record<Heroes, HeroStrength>>;
 
+type Roles = 'tank' | 'damage' | 'support';
+
+export type TeamMember = {
+  role: Roles;
+  name?: Heroes;
+};
+
+export type Team = TeamMember[];
+
 export type Counterpicks = {
   tank: HeroCounterPicks;
   damage: HeroCounterPicks;
@@ -72,6 +81,37 @@ export type Hero = {
     poke: HeroStrength;
     rush: HeroStrength;
   };
+};
+
+export const heroesNames: Record<Roles, Heroes[]> = {
+  tank: ['D.Va', 'Domina', 'Doomfist', 'Hazard', 'Junker Queen', 'Mauga', 'Orisa', 'Ramattra', 'Reinhardt', 'Roadhog', 'Sigma', 'Winston', 'Wrecking Ball', 'Zarya'],
+  damage: [
+    'Anran',
+    'Ashe',
+    'Bastion',
+    'Cassidy',
+    'Echo',
+    'Emre',
+    'Freja',
+    'Genji',
+    'Hanzo',
+    'Junkrat',
+    'Mei',
+    'Pharah',
+    'Reaper',
+    'Shion',
+    'Sierra',
+    'Sojourn',
+    'Soldier 76',
+    'Sombra',
+    'Symmetra',
+    'Torbjorn',
+    'Tracer',
+    'Vendetta',
+    'Venture',
+    'Widowmaker',
+  ],
+  support: ['Ana', 'Baptiste', 'Brigitte', 'Illari', 'Jetpack Cat', 'Juno', 'Kiriko', 'Lifeweaver', 'Lucio', 'Mercy', 'Mizuki', 'Moira', 'Wuyang', 'Zenyatta'],
 };
 
 export const tankHeroes: Hero[] = [
@@ -1193,5 +1233,11 @@ export const supportHeroes: Hero[] = [
     },
   },
 ];
+
+export const heroesByRoles: Record<Roles, Hero[]> = {
+  tank: tankHeroes,
+  damage: damageHeroes,
+  support: supportHeroes,
+};
 
 export const heroes: Hero[] = [...tankHeroes, ...damageHeroes, ...supportHeroes];

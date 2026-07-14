@@ -1,12 +1,9 @@
-import type { Route } from "./+types/home";
-import { CounterPicker } from "../counterPicker/counterPicker";
+import { redirect } from 'react-router';
 
-export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Overwatch counterpicker" },
-  ];
+export function loader() {
+  return redirect('/chart');
 }
 
 export default function Home() {
-  return <CounterPicker />;
+  return null;
 }

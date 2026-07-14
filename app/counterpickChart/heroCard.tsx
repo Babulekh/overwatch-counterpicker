@@ -1,11 +1,11 @@
-import type { Counterpicks, Heroes } from '../heroes';
+import type { Counterpicks, Heroes } from '../data/heroes';
 
 type Props = {
   name: Heroes;
   counterpicks: Counterpicks;
 };
 
-export function HeroCard({ name, counterpicks }: Props) {
+export default function Component({ name, counterpicks }: Props) {
   return (
     <div className="flex items-start gap-2">
       <img
