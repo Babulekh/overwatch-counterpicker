@@ -18,13 +18,14 @@ const menuItems: MenuItem[] = [
   },
 ];
 
-export default function Route() {
+export default function MainLayout() {
   return (
     <div>
       <div className="flex justify-center">
         <div className="flex">
           {menuItems.map(({ name, link }) => (
             <NavLink
+              key={name}
               className="p-4"
               to={link}
               style={({ isActive, isPending, isTransitioning }) => {

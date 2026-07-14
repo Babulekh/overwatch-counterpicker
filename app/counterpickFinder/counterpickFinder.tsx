@@ -132,15 +132,17 @@ export default function Component() {
             </div>
           ))}
         </div>
-        <div className="flex flex-col justify-center">
-          Counters{' '}
-          {teamCounters.map(([hero, strength]) => (
-            <div className="flex gap-1">
-              <div>{hero}: </div>
-              <div>{strength}</div>
-            </div>
-          ))}
-        </div>
+        {teamCounters.length > 0 && (
+          <div className="flex flex-col justify-center">
+            Counters{' '}
+            {teamCounters.map(([hero, strength]) => (
+              <div className="flex gap-1">
+                <div>{hero}: </div>
+                <div>{strength}</div>
+              </div>
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );

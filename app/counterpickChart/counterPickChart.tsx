@@ -2,7 +2,7 @@ import { useMemo, useReducer, useState } from 'react';
 
 import HeroCard from './heroCard';
 
-import { tankHeroes, damageHeroes, supportHeroes, type Team, type Heroes, heroesNames, heroesByRoles } from '../data/heroes';
+import { tankHeroes, damageHeroes, supportHeroes } from '../data/heroes';
 
 export default function Component() {
   const [heroSearch, setHeroSearch] = useState('');
@@ -25,6 +25,7 @@ export default function Component() {
         type="text"
         value={heroSearch}
         onChange={(e) => setHeroSearch(e.target.value)}
+        placeholder='Filter...'
       />
 
       <div className="w-11/12 flex flex-col gap-8 items-center">
