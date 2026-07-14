@@ -56,7 +56,7 @@ type HeroStrength = 1 | 3 | 5 | 7;
 
 type HeroCounterPicks = Partial<Record<Heroes, HeroStrength>>;
 
-type Roles = 'tank' | 'damage' | 'support';
+export type Roles = 'tank' | 'damage' | 'support';
 
 export type TeamMember = {
   role: Roles;

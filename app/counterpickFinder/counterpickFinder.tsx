@@ -2,6 +2,8 @@ import { useMemo, useReducer } from 'react';
 
 import { type Team, type Heroes, heroesNames, heroesByRoles } from '../data/heroes';
 
+import TeamMember from './teamMember';
+
 export default function Component() {
   const [yourTeam, yourTeamdispatch] = useReducer(teamReducer, [
     {
@@ -42,11 +44,11 @@ export default function Component() {
     return Object.entries(counters).sort((a, b) => b[1] - a[1]);
   }, [yourTeam]);
 
-  function teamReducer(yourTeam: Team, action: { type: 'changed' | 'deleted'; heroName?: Heroes; index: number }) {
+  function teamReducer(yourTeam: Team, action: { type: 'changed' | 'deleted'; heroName?: Heroes; position: number }) {
     switch (action.type) {
       case 'changed': {
-        return yourTeam.map((teamMember, index) => {
-          if (index === action.index) {
+        return yourTeam.map((teamMember, position) => {
+          if (position === action.position) {
             return {
               ...teamMember,
               name: action.heroName,
@@ -57,8 +59,8 @@ export default function Component() {
         });
       }
       case 'deleted': {
-        return yourTeam.map((teamMember, index) => {
-          if (index === action.index) {
+        return yourTeam.map((teamMember, position) => {
+          if (position === action.position) {
             return {
               ...teamMember,
               name: undefined,
@@ -74,73 +76,58 @@ export default function Component() {
     }
   }
 
-  function handleChangeYourTeam(heroName: Heroes, index: number) {
+  function handleChangeYourTeam(heroName: Heroes, position: number) {
     yourTeamdispatch({
       type: 'changed',
       heroName,
-      index,
+      position,
     });
   }
 
-  function handleDeleteYourTeam(index: number) {
+  function handleDeleteYourTeam(position: number) {
     yourTeamdispatch({
       type: 'deleted',
-      index,
+      position,
     });
   }
 
   return (
     <div className="flex flex-col gap-2 items-center justify-center pt-16 pb-16">
       <div className="w-11/12 flex gap-20">
-        <div className="w-1/3 flex flex-col gap-4">
-          {yourTeam.map(({ role, name }, index) => (
-            <div
-              key={index}
-              className="flex gap-1 items-center">
-              <img src={`./Role Icons/${role}.svg`} />
-
-              {name ? (
-                <div className="flex gap-1 items-center">
-                  <img
-                    className="w-20 h-20 rounded-2xl"
-                    style={{ background: '#c8ddf8' }}
-                    src={`./Hero Images/${name}.png`}
-                  />
-                  <div
-                    className="rounded-2xl p-2"
-                    style={{ background: '#c8ddf8' }}>
-                    <div className="text-2xl">{name}</div>
-                  </div>
-                  <div
-                    className="rounded-full p-2 border cursor-pointer select-none"
-                    onClick={() => handleDeleteYourTeam(index)}>
-                    Clear selection
-                  </div>
-                </div>
-              ) : (
-                <div className="h-20 flex items-center">
-                  <select
-                    className="cursor-pointer"
-                    onChange={(e) => handleChangeYourTeam((e.target as HTMLSelectElement).value as Heroes, index)}>
-                    <option>Select a hero...</option>
-                    {heroesNames[role].map((name) => (
-                      <option key={name}>{name}</option>
-                    ))}
-                  </select>
-                </div>
-              )}
-            </div>
+        <div className="w-2/5 flex flex-col gap-4">
+          {yourTeam.map(({ role, name }, position) => (
+            <TeamMember
+              key={position}
+              name={name}
+              role={role}
+              onSelect={(heroName) => handleChangeYourTeam(heroName, position)}
+              onDelete={() => handleDeleteYourTeam(position)}
+            />
           ))}
         </div>
         {teamCounters.length > 0 && (
-          <div className="flex flex-col justify-center">
-            Counters{' '}
-            {teamCounters.map(([hero, strength]) => (
-              <div className="flex gap-1">
-                <div>{hero}: </div>
-                <div>{strength}</div>
-              </div>
-            ))}
+          <div className="flex flex-col gap-2 justify-center items-center w-full h-full">
+            <div className="text-2xl">Counters</div>
+            <div className="grid grid-cols-4 gap-2">
+              {teamCounters.map(([hero, strength]) => (
+                <div className="flex items-end gap-2">
+                  <div className="w-30 flex flex-col gap-2 items-center">
+                    <div className="text-2xl whitespace-nowrap">{hero}</div>
+                    <img
+                      className="w-30 h-30 rounded-2xl"
+                      style={{ background: '#c8ddf8' }}
+                      src={`./Hero Images/${hero}.png`}
+                    />
+                  </div>
+                  <div
+                    className="w-30 h-30 rounded-2xl flex justify-center items-start relative text-black p-2"
+                    style={{ background: '#c8ddf8' }}>
+                    <div>Strength</div>
+                    <div className="text-4xl w-full h-full absolute flex justify-center items-center inset-0">{strength}</div>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         )}
       </div>
